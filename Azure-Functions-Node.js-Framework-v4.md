@@ -1,4 +1,4 @@
-v4 of the Node.js Framework for Azure Functions is an exciting new release with many long-awaited features! 🎉🚀 It is currently in the "internal testing" phase, meaning we are getting feedback from our internal partners before doing an official "public preview". That being said, anyone is welcome to try it out and give feedback, but you should expect some rough edges and breaking changes.
+v4 of the Node.js Framework for Azure Functions is an exciting new release with many long-awaited features! 🎉🚀 It is currently in the "internal testing" phase, meaning we are getting feedback from our internal partners before doing an official "public preview". Anyone is welcome to try it out and give feedback, but at this point you should expect some rough edges and breaking changes.
 
 # Prerequisites
 
@@ -28,12 +28,51 @@ _**Action Item**_: Make sure you have defined a `main` field in your `package.js
 
 Say goodbye 👋 to "function.json" files! All of the config that you were previously specifying in a "function.json" file will be defined directly in your TypeScript or JavaScript files. In addition, many properties no longer need to be explicitly specified.
 
-### Old
-
 <table>
 <tr>
-<th> helloWorld/function.json </th>
-<th> helloWorld/index.ts </th>
+<th> Old </th>
+<th> New </th>
+</tr>
+<tr/>
+<tr>
+<td>
+
+```javascript
+module.exports = async function (context, req) {
+  context.log('HTTP function processed a request');
+
+  const name = req.query.name
+    || req.body
+    || 'world';
+
+  context.res = {
+    body: `Hello, ${name}!`
+  };
+};
+```
+
+</td>
+<td>
+
+```javascript
+const { app } = require("@azure/functions");
+
+app.http('helloWorld1', {
+  methods: ['GET', 'POST'],
+  handler: async (context, request) => {
+    context.log('Http function processed request');
+
+    const name = request.query.get('name') 
+      || await request.text() 
+      || 'world';
+
+    return { body: `Hello, ${name}!` };
+  }
+});
+```
+
+</td>
+</td>
 </tr>
 <tr/>
 <tr>
@@ -41,76 +80,30 @@ Say goodbye 👋 to "function.json" files! All of the config that you were previ
 
 ```json
 {
-    "bindings": [
-        {
-            "authLevel": "anonymous",
-            "type": "httpTrigger",
-            "direction": "in",
-            "name": "req",
-            "methods": [
-                "get",
-                "post"
-            ]
-        },
-        {
-            "type": "http",
-            "direction": "out",
-            "name": "res"
-        }
-    ],
-    "scriptFile": "../dist/helloWorld1/index.js"
+  "bindings": [
+    {
+      "authLevel": "anonymous",
+      "type": "httpTrigger",
+      "direction": "in",
+      "name": "req",
+      "methods": [
+        "get",
+        "post"
+      ]
+    },
+    {
+      "type": "http",
+      "direction": "out",
+      "name": "res"
+    }
+  ]
 }
 ```
 
 </td>
 <td>
 
-```typescript
-import { InvocationContext, HttpRequest } from "@azure/functions"
-
-async function helloWorld1(context: InvocationContext, req: HttpRequest): Promise<void> {
-    context.log('HTTP trigger function processed a request.');
-
-    const name = req.query.name || req.body || 'world';
-
-    context.res = {
-        body: `Hello, ${name}!`
-    };
-};
-
-export default helloWorld1;
-```
-
-</td>
-</tr>
-</table>
-
-### New
-
-<table>
-<tr>
-<th> helloWorld1.ts </th>
-</tr>
-<tr/>
-<tr>
-<td>
-
-```typescript
-import { app, HttpRequest, HttpResponse, InvocationContext } from "@azure/functions";
-
-export async function helloWorld1(context: InvocationContext, request: HttpRequest): Promise<HttpResponse> {
-    context.log(`Http function processed request for url "${request.url}"`);
-
-    const name = request.query.get('name') || await request.text() || 'world';
-
-    return { body: `Hello, ${name}!` };
-};
-
-app.http('helloWorld1', {
-    methods: ['GET', 'POST'],
-    handler: helloWorld1
-});
-```
+✨ _Nothing_ ✨
 
 </td>
 </tr>
@@ -118,7 +111,7 @@ app.http('helloWorld1', {
 
 ## Simplified context, inputs, and outputs
 
-The context object has been simplified to reduce duplication and make it easier to write unit tests. [#204](https://github.com/Azure/azure-functions-nodejs-worker/issues/204). We have also streamlined the primary input and output so that they will always be the argument and return value of your function. If you are interested in how to work with secondary inputs/outputs in the new programming model, see (_doc that still needs to be written_);
+The context object has been simplified to reduce duplication and make it easier to write unit tests. We have also streamlined the primary input and output so that they will always be the argument and return value of your function. If you are interested in how to work with secondary inputs/outputs in the new programming model, see (_doc that still needs to be written_);
 
 ### Accessing the primary input, aka the reason your function was triggered
 
@@ -131,19 +124,19 @@ The context object has been simplified to reduce duplication and make it easier 
 <tr>
 <td>
 
-```typescript
+```javascript
 async function helloWorld1(context, request) {
-    const option1 = request;
-    const option2 = context.req;
-    const option3 = context.bindings.req;
+  const option1 = request;
+  const option2 = context.req;
+  const option3 = context.bindings.req;
 ```
 
 </td>
 <td>
 
-```typescript
+```javascript
 async function helloWorld1(context, request) {
-    const onlyOption = request;
+  const onlyOption = request;
 ```
 
 </td>
@@ -161,34 +154,34 @@ async function helloWorld1(context, request) {
 <tr>
 <td>
 
-```typescript
+```javascript
 // Option 1
 context.res = {
-    body: `Hello, ${name}!`
+  body: `Hello, ${name}!`
 };
 // Option 2, although you can't combine context.done with any async code
 context.done(null, {
-    body: `Hello, ${name}!`
+  body: `Hello, ${name}!`
 });
 // Option 3
 context.res.send(`Hello, ${name}!`);
 // Option 4, if "name" in "function.json" is set to "res"
 context.bindings.res = {
-    body: `Hello, ${name}!`
+  body: `Hello, ${name}!`
 }
 // Option 5, if "name" in "function.json" is set to "$return"
 return {
-    body: `Hello, ${name}!`
+  body: `Hello, ${name}!`
 };
 ```
 
 </td>
 <td>
 
-```typescript
+```javascript
 // Only option
 return { 
-    body: `Hello, ${name}!` 
+  body: `Hello, ${name}!` 
 };
 ```
 
@@ -212,11 +205,11 @@ Not possible 😮
 </td>
 <td>
 
-```typescript
+```javascript
 const testInvocationContext = new InvocationContext({
-    functionName: 'testFunctionName',
-    invocationId: 'testInvocationId',
-    logHandler: (_level, ...args) => console.log(...args)
+  functionName: 'testFunctionName',
+  invocationId: 'testInvocationId',
+  logHandler: (_level, ...args) => console.log(...args)
 });
 ```
 
