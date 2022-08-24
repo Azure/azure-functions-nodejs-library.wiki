@@ -113,7 +113,7 @@ app.http('helloWorld1', {
 
 The context object has been simplified to reduce duplication and make it easier to write unit tests. We have also streamlined the primary input and output so that they will always be the argument and return value of your function. If you are interested in how to work with secondary inputs/outputs in the new programming model, see (_doc that still needs to be written_);
 
-### Accessing the primary input, aka the reason your function was triggered
+### Getting the primary input, aka trigger
 
 <table>
 <tr>
@@ -159,17 +159,17 @@ async function helloWorld1(context, request) {
 context.res = {
   body: `Hello, ${name}!`
 };
-// Option 2, although you can't combine context.done with any async code
+// Option 2, but you can't use this with any async code
 context.done(null, {
   body: `Hello, ${name}!`
 });
 // Option 3
 context.res.send(`Hello, ${name}!`);
-// Option 4, if "name" in "function.json" is set to "res"
+// Option 4, if "name" in "function.json" is "res"
 context.bindings.res = {
   body: `Hello, ${name}!`
 }
-// Option 5, if "name" in "function.json" is set to "$return"
+// Option 5, if "name" in "function.json" is "$return"
 return {
   body: `Hello, ${name}!`
 };
