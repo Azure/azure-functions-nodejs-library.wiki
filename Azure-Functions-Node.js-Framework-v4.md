@@ -19,6 +19,7 @@ If you are creating your own app, there are a few important things to keep in mi
 
 - Anything in Azure. Preview support in Azure will be included in v4.12.0 of the host which has yet to roll out
 - Anything regarding creating from a template. We are still working on tooling support
+- Durable functions. We hope to have this ready by public preview
 
 # Changes from v3
 
