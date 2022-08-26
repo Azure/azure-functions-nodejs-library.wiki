@@ -11,7 +11,7 @@ For a ready-to-run app, clone this repository and follow the instructions in tha
 
 If you are creating your own app, there are a few important things to keep in mind:
 1. Make sure to reference the following preview npm packages in your package.json:
-    - `"@azure/functions": "4.0.0-alpha.1"`: The main npm package that supports the new framework
+    - `"@azure/functions": "4.0.0-alpha.2"`: The main npm package that supports the new framework
     - `"func-cli-nodejs-v4": "4.0.4764"`: A preview build of the func cli that contains support for the new framework on the worker/host side of things
 1. If you are using an extension bundle beware of a bug causing the error `Microsoft.Azure.WebJobs.Script: _dispatcher.`. Until that is fixed you must remove the "NetheriteProviderStartup" entry in the following file: `~/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/2.13.0/bin/extensions.json`
 
