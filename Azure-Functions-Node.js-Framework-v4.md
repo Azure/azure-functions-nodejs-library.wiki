@@ -7,36 +7,18 @@ v4 of the Node.js Framework for Azure Functions is an exciting new release with 
 
 # Setup
 
-1. Clone this repository: https://github.com/ejizba/func-nodejs-prototype
-1. Add a `local.settings.json` file with the following contents:
+For a ready-to-run app, clone this repository and follow the instructions in that README: https://github.com/ejizba/func-nodejs-prototype
 
-    ```json
-    {
-        "IsEncrypted": false,
-        "Values": {
-            "FUNCTIONS_WORKER_RUNTIME": "node",
-            "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
-            "AzureWebJobsStorage": "",
-            "storage_APPSETTING": "",
-            "cosmosDB_APPSETTING": "",
-            "serviceBus_APPSETTING": "",
-            "eventHub_APPSETTING": ""
-        }
-    }
-    ```
-
-1. Run `npm install`
-1. Run `npm start`
-1. Voila ✨ you have a running function app!
-
-## A few notes about the sample repository:
-1. It is referencing the following preview npm packages. If you want to create your own test app, make sure to reference these in your package.json:
+If you are creating your own app, there are a few important things to keep in mind:
+1. Make sure to reference the following preview npm packages in your package.json:
     - `"@azure/functions": "4.0.0-alpha.1"`: The main npm package that supports the new framework
     - `"func-cli-nodejs-v4": "4.0.4764"`: A preview build of the func cli that contains support for the new framework on the worker/host side of things
-1. By default, only a simple http and timer trigger are enabled. To enable many more functions, you can change the `main` field in "package.json" to `dist/src/functions/*.js`. You will have to add connection strings to appropriate azure resources as necessary in your `local.settings.json`
-1. The following features are not yet supported:
-    - Anything in Azure. This can only be run locally until v4.12.0 of the Azure Functions Host rolls out
-    - Anything regarding creating from a template
+1. If you are using an extension bundle beware of a bug causing the error `Microsoft.Azure.WebJobs.Script: _dispatcher.`. Until that is fixed you must remove the "NetheriteProviderStartup" entry in the following file: `~/.azure-functions-core-tools/Functions/ExtensionBundles/Microsoft.Azure.Functions.ExtensionBundle/2.13.0/bin/extensions.json`
+
+# Not supported yet
+
+- Anything in Azure. Preview support in Azure will be included in v4.12.0 of the host which has yet to roll out
+- Anything regarding creating from a template. We are still working on tooling support
 
 # Changes from v3
 
