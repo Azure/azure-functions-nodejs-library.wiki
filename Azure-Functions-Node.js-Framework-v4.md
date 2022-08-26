@@ -7,8 +7,36 @@ v4 of the Node.js Framework for Azure Functions is an exciting new release with 
 
 # Setup
 
-1. Run this script to download a test version of the Functions CLI: _still needs to be written_
-2. Clone this repo to view a sample app: https://github.com/ejizba/func-nodejs-prototype
+1. Clone this repository: https://github.com/ejizba/func-nodejs-prototype
+1. Add a `local.settings.json` file with the following contents:
+
+    ```json
+    {
+        "IsEncrypted": false,
+        "Values": {
+            "FUNCTIONS_WORKER_RUNTIME": "node",
+            "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+            "AzureWebJobsStorage": "",
+            "storage_APPSETTING": "",
+            "cosmosDB_APPSETTING": "",
+            "serviceBus_APPSETTING": "",
+            "eventHub_APPSETTING": ""
+        }
+    }
+    ```
+
+1. Run `npm install`
+1. Run `npm start`
+1. Voila ✨ you have a running function app!
+
+## A few notes about the sample repository:
+1. It is referencing the following preview npm packages. If you want to create your own test app, make sure to reference these in your package.json:
+    - `"@azure/functions": "4.0.0-alpha.1"`: The main npm package that supports the new framework
+    - `"func-cli-nodejs-v4": "4.0.4764"`: A preview build of the func cli that contains support for the new framework on the worker/host side of things
+1. By default, only a simple http and timer trigger are enabled. To enable many more functions, you can change the `main` field in "package.json" to `dist/src/functions/*.js`. You will have to add connection strings to appropriate azure resources as necessary in your `local.settings.json`
+1. The following features are not yet supported:
+    - Anything in Azure. This can only be run locally until v4.12.0 of the Azure Functions Host rolls out
+    - Anything regarding creating from a template
 
 # Changes from v3
 
