@@ -122,7 +122,7 @@ app.http('helloWorld1', {
 
 ## Simplified context, inputs, and outputs
 
-The context object has been simplified to reduce duplication and make it easier to write unit tests. We have also streamlined the primary input and output so that they will always be the argument and return value of your function. If you are interested in how to work with secondary inputs/outputs in the new programming model, see (_doc that still needs to be written_);
+The context object has been simplified to reduce duplication and make it easier to write unit tests. We have also streamlined the primary input and output so that they will always be the argument and return value of your function. If you are interested in how to work with secondary inputs/outputs in the new programming model, see [here](https://github.com/Azure/azure-functions-nodejs-library/wiki/Secondary-inputs-and-outputs);
 
 ### Getting the primary input, aka trigger
 
