@@ -13,7 +13,7 @@ const queueOutput = output.storageQueue({
 ```
 
 Second, when registering the function, you must pass the output config to the function options:
-```
+```typescript
 app.http('helloWorldWithExtraOutput', {
     ...
     extraOutputs: [queueOutput],
@@ -22,7 +22,7 @@ app.http('helloWorldWithExtraOutput', {
 ```
 
 Lastly, inside the function handler, you can set the value of the output on the `context.extraOutputs` object:
-```
+```typescript
 context.extraOutputs.set(queueOutput, <output value>);
 ```
 
