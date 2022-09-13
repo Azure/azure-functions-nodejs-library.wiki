@@ -14,6 +14,7 @@ If you are creating your own app, there are a few important things to keep in mi
     - `"@azure/functions": "^4.0.0-alpha.2"`: The main npm package that supports the new framework
     - `"func-cli-nodejs-v4": "4.0.4764"`: A preview build of the func cli that contains support for the new framework on the worker/host side of things
 1. If you are using an extension bundle, you must be on version 3.15.0 or greater (you can specify `[3.15.0, 4.0.0)` as the range in your "host.json") otherwise you may run into an error like  `Microsoft.Azure.WebJobs.Script: _dispatcher.`.
+1. The [`AzureWebJobsStorage`](https://docs.microsoft.com/azure/azure-functions/functions-app-settings#azurewebjobsstorage) setting is currently required in your `local.settings.json` for all trigger types (even http) until [#8614](https://github.com/Azure/azure-functions-host/issues/8614) is fixed. You may set it to `UseDevelopmentStorage=true` to use the [local storage emulator](https://docs.microsoft.com/azure/storage/common/storage-use-azurite) or you may set it to a connection string for a storage account in Azure.
 
 # Not supported yet
 
@@ -233,3 +234,17 @@ const testInvocationContext = new InvocationContext({
 We have adjusted our http request and response types to be similar to the [fetch standard](https://fetch.spec.whatwg.org/) supported by most browser environments. We are currently leveraging the [undici npm package](https://www.npmjs.com/package/undici) for part of that support, which is the same package [currently being integrated](https://nodejs.org/blog/announcements/v18-release-announce/#fetch-experimental) into Node.js core for v18. Once support for the fetch api is marked stable in Node.js core, we will likely switch from the standalone `undici` package to core Node.js support with minimal changes necessary.
 
 _Example docs coming soon..._
+
+# Troubleshooting
+
+> A host error has occurred during startup operation '00000000-0000-0000-0000-000000000000'.
+> Microsoft.Azure.WebJobs.Extensions.DurableTask: Unable to resolve the Azure Storage connection named 'Storage'.
+> Value cannot be null. (Parameter 'provider')
+
+Make sure you have [`AzureWebJobsStorage`](https://docs.microsoft.com/azure/azure-functions/functions-app-settings#azurewebjobsstorage) set in your `local.settings.json`. This is currently required for all triggers (even http) until [#8614](https://github.com/Azure/azure-functions-host/issues/8614) is fixed. You may set it to `UseDevelopmentStorage=true` to use the [local storage emulator](https://docs.microsoft.com/azure/storage/common/storage-use-azurite) or you may set it to a connection string for a storage account in Azure.
+
+> A host error has occurred during startup operation '00000000-0000-0000-0000-000000000000'.
+> Microsoft.Azure.WebJobs.Script: _dispatcher.
+> Value cannot be null. (Parameter 'provider')
+
+Make sure you are using extension bundle v3.15.0 or higher due to [this bug](https://github.com/Azure/azure-functions-host/issues/8559). You can set the version range to `[3.15.0, 4.0.0)` in your `host.json`.
