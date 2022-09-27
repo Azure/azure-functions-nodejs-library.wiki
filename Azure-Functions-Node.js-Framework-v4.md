@@ -11,7 +11,7 @@ For a ready-to-run app, clone this repository and follow the instructions in tha
 
 If you are creating your own app, there are a few important things to keep in mind:
 1. Make sure to reference the following preview npm packages in your package.json:
-    - `"@azure/functions": "^4.0.0-alpha.2"`: The main npm package that supports the new framework
+    - `"@azure/functions": "^4.0.0-alpha.3"`: The main npm package that supports the new framework
     - `"func-cli-nodejs-v4": "4.0.4764"`: A preview build of the func cli that contains support for the new framework on the worker/host side of things
 1. If you are using an extension bundle, you must be on version 3.15.0 or greater (you can specify `[3.15.0, 4.0.0)` as the range in your "host.json") otherwise you may run into an error like  `Microsoft.Azure.WebJobs.Script: _dispatcher.`.
 1. The [`AzureWebJobsStorage`](https://docs.microsoft.com/azure/azure-functions/functions-app-settings#azurewebjobsstorage) setting is currently required in your `local.settings.json` for all trigger types (even http) until [#8614](https://github.com/Azure/azure-functions-host/issues/8614) is fixed. You may set it to `UseDevelopmentStorage=true` to use the [local storage emulator](https://docs.microsoft.com/azure/storage/common/storage-use-azurite) or you may set it to a connection string for a storage account in Azure.
