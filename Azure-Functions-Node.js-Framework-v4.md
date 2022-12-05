@@ -4,6 +4,9 @@ v4 of the Node.js Framework for Azure Functions is an exciting new release with 
 
 - Node.js v18+
 - TypeScript v4+
+- Azure Functions Host v4.14+
+- Azure Functions Core Tools v4.0.4915+ (if running locally)
+- Extension bundle v3.15+ (if using non-http triggers)
 
 # Setup
 
@@ -11,8 +14,6 @@ For a ready-to-run app, clone this repository and follow the instructions in tha
 
 If you are creating your own app, there are a few important things to keep in mind:
 1. Make sure to reference the following preview npm package in your package.json dependencies: `"@azure/functions": "^4.0.0-alpha.4"`
-1. Make sure you are on Azure Functions host v4.14.0 or greater which finished rolling out in early December 2022. If running locally, this corresponds to core tools version `4.0.4915` or greater
-1. If you are using an extension bundle, you must be on version 3.15.0 or greater (you can specify `[3.15.0, 4.0.0)` as the range in your "host.json") otherwise you may run into an error like  `Microsoft.Azure.WebJobs.Script: _dispatcher.`.
 1. The [`AzureWebJobsStorage`](https://docs.microsoft.com/azure/azure-functions/functions-app-settings#azurewebjobsstorage) setting is currently required in your `local.settings.json` for all trigger types (even http) until [#8614](https://github.com/Azure/azure-functions-host/issues/8614) is fixed. You may set it to `UseDevelopmentStorage=true` to use the [local storage emulator](https://docs.microsoft.com/azure/storage/common/storage-use-azurite) or you may set it to a connection string for a storage account in Azure.
 
 # Not supported yet
