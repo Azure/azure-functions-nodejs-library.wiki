@@ -23,6 +23,10 @@ If you are creating your own app, there are a few important things to keep in mi
 
 # Changes from v3
 
+## Order of arguments
+
+Rather than accepting `(context, request)` as the inputs to your function, the order has been switched to `(request, context)`. See [#34](https://github.com/Azure/azure-functions-nodejs-library/issues/34) for more information.
+
 ## NPM package
 
 For the first time, the ["@azure/functions" npm package](https://www.npmjs.com/package/@azure/functions) will contain the primary source code that backs the Node.js Framework for Azure Functions. Previously, that code shipped directly in Azure and the package only had the TypeScript types. Moving forward both JavaScript and TypeScript users will need to include this package in their app.
