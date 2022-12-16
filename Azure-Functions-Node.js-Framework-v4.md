@@ -70,7 +70,7 @@ const { app } = require("@azure/functions");
 
 app.http('helloWorld1', {
   methods: ['GET', 'POST'],
-  handler: async (context, request) => {
+  handler: async (request, context) => {
     context.log('Http function processed request');
 
     const name = request.query.get('name') 
@@ -146,7 +146,7 @@ async function helloWorld1(context, request) {
 <td>
 
 ```javascript
-async function helloWorld1(context, request) {
+async function helloWorld1(request, context) {
   const onlyOption = request;
 ```
 
