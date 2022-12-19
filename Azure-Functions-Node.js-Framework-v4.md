@@ -16,10 +16,10 @@ If you are creating your own app, there are a few important things to keep in mi
 1. Make sure to reference the following preview npm package in your package.json dependencies: `"@azure/functions": "^4.0.0-alpha.6"`
 1. The [`AzureWebJobsStorage`](https://docs.microsoft.com/azure/azure-functions/functions-app-settings#azurewebjobsstorage) setting is currently required in your `local.settings.json` for all trigger types (even http) until [#8614](https://github.com/Azure/azure-functions-host/issues/8614) is fixed. You may set it to `UseDevelopmentStorage=true` to use the [local storage emulator](https://docs.microsoft.com/azure/storage/common/storage-use-azurite) or you may set it to a connection string for a storage account in Azure.
 
-# Not supported yet
+# Other support
 
-- Anything regarding creating from a template. We are still working on tooling support
-- Durable functions. We hope to have this ready by public preview
+- Durable Functions: See [here](https://github.com/ejizba/func-nodejs-prototype/blob/durable/README.md) for more information
+- VS Code: Install [this build](https://dev.azure.com/ms-azuretools/AzCode/_build/results?buildId=55981&view=results) using [these instructions](https://aka.ms/azCodeInsiders) and add `"azureFunctions.showNodeProgrammingModel": true` to your VS Code settings. Select "Model V4 (Preview)" when creating a project to get started, and you will also be able to create functions in that project.
 
 # Changes from v3
 
