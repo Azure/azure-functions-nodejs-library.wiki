@@ -10,7 +10,7 @@ v4 of the Node.js Framework for Azure Functions is an exciting new release with 
 
 # Setup
 
-For a ready-to-run app, clone this repository and follow the instructions in that README: https://github.com/ejizba/func-nodejs-prototype
+For a ready-to-run app, clone the following repository and follow the instructions in that README: https://github.com/ejizba/func-nodejs-prototype
 
 If you are creating your own app, there are a few important things to keep in mind:
 1. Make sure to reference the following preview npm package in your package.json dependencies: `"@azure/functions": "^4.0.0-alpha.6"`
