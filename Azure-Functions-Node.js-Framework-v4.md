@@ -13,7 +13,7 @@ v4 of the Node.js Framework for Azure Functions is an exciting new release with 
 For a ready-to-run app, clone the following repository and follow the instructions in that README: https://github.com/ejizba/func-nodejs-prototype
 
 If you are creating your own app, there are a few important things to keep in mind:
-1. Make sure to reference the following preview npm package in your package.json dependencies: `"@azure/functions": "^4.0.0-alpha.7"`
+1. Make sure to reference the following preview npm package in your package.json dependencies: `"@azure/functions": "^4.0.0-alpha.8"`
 1. The [`AzureWebJobsStorage`](https://docs.microsoft.com/azure/azure-functions/functions-app-settings#azurewebjobsstorage) setting is currently required in your `local.settings.json` for all trigger types (even http) until [#8614](https://github.com/Azure/azure-functions-host/issues/8614) is fixed. You may set it to `UseDevelopmentStorage=true` to use the [local storage emulator](https://docs.microsoft.com/azure/storage/common/storage-use-azurite) or you may set it to a connection string for a storage account in Azure.
 1. You must set `AzureWebJobsFeatureFlags` to `EnableWorkerIndexing` in your `local.settings.json` when running locally or in your app settings when running in Azure
 
