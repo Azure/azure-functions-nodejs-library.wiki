@@ -236,15 +236,19 @@ const testInvocationContext = new InvocationContext({
 
 We have adjusted our http request and response types to be similar to the [fetch standard](https://fetch.spec.whatwg.org/) supported by most browser environments. We are currently leveraging the [undici npm package](https://www.npmjs.com/package/undici) for part of that support, which is the same package [currently being integrated](https://github.com/nodejs/undici/issues/1737) into Node.js core for v18. Once support for the fetch api is marked stable in Node.js core, we will likely switch from the standalone `undici` package to core Node.js support with minimal changes necessary.
 
-### Getting the body
+### HttpRequest
 
 <table>
 <tr>
+<th> Property Name </th>
 <th> Old </th>
 <th> New </th>
 </tr>
 <tr/>
 <tr>
+<td>
+Body
+</td>
 <td>
 
 ```javascript
@@ -272,6 +276,48 @@ const body = await request.formData();
 const body = await request.arrayBuffer();
 // returns a Node.js Blob object
 const body = await request.blob();
+```
+
+</td>
+</tr>
+<tr/>
+<tr>
+<td>
+Header
+</td>
+<td>
+
+```javascript
+const header = request.get('content-type');
+const header = request.headers.get('content-type');
+const header = context.bindingData.headers['content-type'];
+```
+
+</td>
+<td>
+
+```javascript
+const header = request.headers.get('content-type');
+```
+
+</td>
+</tr>
+<tr/>
+<tr>
+<td>
+Query param
+</td>
+<td>
+
+```javascript
+const name = request.query.name;
+```
+
+</td>
+<td>
+
+```javascript
+const name = request.query.get('name');
 ```
 
 </td>
