@@ -266,15 +266,10 @@ const body = await request.parseFormBody();
 <td>
 
 ```javascript
-// returns a string
 const body = await request.text();
-// returns a json-parsed object
 const body = await request.json();
-// returns an object representing a form
 const body = await request.formData();
-// returns a Node.js ArrayBuffer
 const body = await request.arrayBuffer();
-// returns a Node.js Blob object
 const body = await request.blob();
 ```
 
