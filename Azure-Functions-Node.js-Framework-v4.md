@@ -324,6 +324,106 @@ const name = request.query.get('name');
 </tr>
 </table>
 
+### HttpResponse
+
+<table>
+<tr>
+<th> Property Name </th>
+<th> Old </th>
+<th> New </th>
+</tr>
+<tr/>
+<tr>
+<td>
+Status
+</td>
+<td>
+
+```javascript
+context.res.status(200);
+
+context.res = { status: 200}
+context.res = { statusCode: 200 };
+
+return { status: 200};
+return { statusCode: 200 };
+```
+
+</td>
+<td>
+
+```javascript
+return { status: 200 };
+```
+
+</td>
+</tr>
+<tr/>
+<tr>
+<td>
+Body
+</td>
+<td>
+
+```javascript
+context.res.send("Hello, world!");
+context.res.end("Hello, world!");
+
+context.res = { body: "Hello, world!" }
+
+return { body: "Hello, world!" };
+```
+
+</td>
+<td>
+
+```javascript
+return { body: "Hello, world!" };
+```
+
+</td>
+</tr>
+<tr/>
+<tr>
+<td>
+Header
+</td>
+<td>
+
+```javascript
+response.set('content-type', 'application/json');
+response.setHeader('content-type', 'application/json');
+
+response.headers = { 'content-type': 'application/json' }
+
+context.res = {
+  headers: { 'content-type': 'application/json' }
+};
+
+return {
+  headers: { 'content-type': 'application/json' }
+};
+```
+
+</td>
+<td>
+
+```javascript
+// Option 1: Use the `HttpResponse` class
+const response = new HttpResponse();
+response.headers.set('content-type', 'application/json');
+return response;
+
+// Option 2: Return `HttpResponseInit` interface
+return {
+  headers: { 'content-type': 'application/json' }
+};
+```
+
+</td>
+</tr>
+</table>
+
 # Troubleshooting
 
 > A host error has occurred during startup operation '00000000-0000-0000-0000-000000000000'.
