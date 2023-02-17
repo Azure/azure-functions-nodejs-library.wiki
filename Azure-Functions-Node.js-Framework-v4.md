@@ -234,9 +234,49 @@ const testInvocationContext = new InvocationContext({
 
 ## New HTTP types
 
-We have adjusted our http request and response types to be similar to the [fetch standard](https://fetch.spec.whatwg.org/) supported by most browser environments. We are currently leveraging the [undici npm package](https://www.npmjs.com/package/undici) for part of that support, which is the same package [currently being integrated](https://nodejs.org/blog/announcements/v18-release-announce/#fetch-experimental) into Node.js core for v18. Once support for the fetch api is marked stable in Node.js core, we will likely switch from the standalone `undici` package to core Node.js support with minimal changes necessary.
+We have adjusted our http request and response types to be similar to the [fetch standard](https://fetch.spec.whatwg.org/) supported by most browser environments. We are currently leveraging the [undici npm package](https://www.npmjs.com/package/undici) for part of that support, which is the same package [currently being integrated](https://github.com/nodejs/undici/issues/1737) into Node.js core for v18. Once support for the fetch api is marked stable in Node.js core, we will likely switch from the standalone `undici` package to core Node.js support with minimal changes necessary.
 
-_Example docs coming soon..._
+### Getting the body
+
+<table>
+<tr>
+<th> Old </th>
+<th> New </th>
+</tr>
+<tr/>
+<tr>
+<td>
+
+```javascript
+// returns a string, object, or Buffer
+const body = request.body;
+// returns a string
+const body = request.rawBody;
+// returns a Buffer
+const body = request.bufferBody;
+// returns an object representing a form
+const body = await request.parseFormBody();
+```
+
+</td>
+<td>
+
+```javascript
+// returns a string
+const body = await request.text();
+// returns a json-parsed object
+const body = await request.json();
+// returns an object representing a form
+const body = await request.formData();
+// returns a Node.js ArrayBuffer
+const body = await request.arrayBuffer();
+// returns a Node.js Blob object
+const body = await request.blob();
+```
+
+</td>
+</tr>
+</table>
 
 # Troubleshooting
 
