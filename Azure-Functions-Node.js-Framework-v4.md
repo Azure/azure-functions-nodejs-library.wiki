@@ -1,4 +1,6 @@
-v4 of the Node.js Framework for Azure Functions is an exciting new release with many long-awaited features! 🎉🚀 It is currently in the "internal testing" phase, meaning we are getting feedback from our internal partners before doing an official "public preview". That being said, anyone (including non-internal folks) is welcome to try it out and give feedback, but expect some rough edges and breaking changes.
+v4 of the Node.js Framework for Azure Functions is an exciting new release with many long-awaited features! 🎉🚀 We plan to make a public preview announcement **_very soon_**, and are currently rolling out the final changes (a couple bug fixes, tooling support, official docs, etc.) in March of 2023.
+
+It is currently in the "internal testing" phase, meaning we are getting feedback from our internal partners before doing an official "public preview". That being said, anyone (including non-internal folks) is welcome to try it out and give feedback, but expect some rough edges and breaking changes.
 
 # Prerequisites
 
