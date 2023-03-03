@@ -1,4 +1,4 @@
-v4 of the Node.js Framework for Azure Functions is an exciting new release with many long-awaited features! 🎉🚀 We plan to make a public preview announcement **_very soon_**, and are currently rolling out the final changes in March of 2023 (a couple bug fixes, tooling support, official docs, etc.). If you want to try it now, you're welcome to follow the steps below which we used during our internal testing phase. Otherwise, stay tuned for the announcement!
+v4 of the Node.js programming model for Azure Functions is an exciting new release with many long-awaited features! 🎉🚀 We plan to make a public preview announcement **_very soon_**, and are currently rolling out the final changes in March of 2023 (a couple bug fixes, tooling support, official docs, etc.). If you want to try it now, you're welcome to follow the steps below which we used during our internal testing phase. Otherwise, stay tuned for the announcement!
 
 # Prerequisites
 
@@ -30,13 +30,13 @@ Rather than accepting `(context, request)` as the inputs to your function, the o
 
 ## NPM package
 
-For the first time, the ["@azure/functions" npm package](https://www.npmjs.com/package/@azure/functions) will contain the primary source code that backs the Node.js Framework for Azure Functions. Previously, that code shipped directly in Azure and the package only had the TypeScript types. Moving forward both JavaScript and TypeScript users will need to include this package in their app.
+For the first time, the ["@azure/functions" npm package](https://www.npmjs.com/package/@azure/functions) will contain the primary source code that backs the Node.js programming model for Azure Functions. Previously, that code shipped directly in Azure and the package only had the TypeScript types. Moving forward both JavaScript and TypeScript users will need to include this package in their app.
 
 _**Action Item**_: Make sure the `@azure/functions` package is listed in the `dependencies` section (not `devDependencies`) of your `package.json` file.
 
 ## App entry point
 
-The new framework lets you structure your code however you want. However, this means you need to define a primary entry point so that we know what file to use. You may also specify multiple entry points by using a glob pattern. Common entry points for TypeScript may be `dist/src/index.js` or `dist/src/functions/*.js` and for JavaScript may be `src/index.js` or `src/functions/*.js`.
+The new model lets you structure your code however you want. However, this means you need to define a primary entry point so that we know what file to use. You may also specify multiple entry points by using a glob pattern. Common entry points for TypeScript may be `dist/src/index.js` or `dist/src/functions/*.js` and for JavaScript may be `src/index.js` or `src/functions/*.js`.
 
 _**Action Item**_: Make sure you have defined a `main` field in your `package.json` file
 
