@@ -20,7 +20,7 @@ If you are creating your own app, there are a few important things to keep in mi
 # Other support
 
 - Durable Functions: See [here](https://github.com/ejizba/func-nodejs-prototype/blob/durable/README.md) for more information
-- VS Code: Install [this build](https://dev.azure.com/ms-azuretools/AzCode/_build/results?buildId=55981&view=results) using [these instructions](https://aka.ms/azCodeInsiders) and add `"azureFunctions.showNodeProgrammingModel": true` to your VS Code settings. Select "Model V4 (Preview)" when creating a project to get started, and you will also be able to create functions in that project.
+- VS Code: Select "Model V4 (Preview)" when creating a project to get started, and you will also be able to create functions in that project.
 
 # Changes from v3
 
