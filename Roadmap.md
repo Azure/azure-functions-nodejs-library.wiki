@@ -17,6 +17,8 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 - Node 20 [#654](https://github.com/Azure/azure-functions-nodejs-worker/issues/654)
 - GA the [new programming model](https://aka.ms/azFuncNodeV4)
+- Hook support [#7](https://github.com/Azure/azure-functions-nodejs-library/issues/7)
+- Stream support
 - Durable Functions
 
 ## Node 20
@@ -36,8 +38,18 @@ We are roughly targeting preview for August 2023 and GA for November 2023.
 
 It's a bit too soon to predict the GA date, but we would roughly guess late summer or fall of 2023.
 
-We will add a more detailed list soon, but for now you can query GA work items here:
-https://github.com/Azure/azure-functions-nodejs-library/issues?q=is%3Aissue+is%3Aopen+label%3A%22GA+blocker%22
+See [this query](https://github.com/Azure/azure-functions-nodejs-library/issues?q=is%3Aissue+is%3Aopen+label%3A%22GA+blocker%22) to track GA work items.
+
+## Hook support
+
+See [this query](https://github.com/Azure/azure-functions-nodejs-library/issues?q=is%3Aopen+is%3Aissue+label%3Ahooks).
+
+## Stream support
+
+We've heard the feedback and we know this is a high priority, but at the same time this is a big item and we realistically don't think we'll be able to release anything within the timeline of this roadmap. For now, we plan to get the ball rolling and work on some prototypes.
+
+- [ ] Prototype stream support for non-HTTP triggers using Azure SDK type bindings
+- [ ] Prototype stream support for HTTP triggers
 
 ## Durable Functions
 
