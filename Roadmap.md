@@ -17,7 +17,6 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 - Node 20 [#654](https://github.com/Azure/azure-functions-nodejs-worker/issues/654)
 - GA the [new programming model](https://aka.ms/azFuncNodeV4)
-- Documentation
 - Hook support [#7](https://github.com/Azure/azure-functions-nodejs-library/issues/7)
 - Stream support
 - Durable Functions
