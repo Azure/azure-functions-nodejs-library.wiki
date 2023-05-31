@@ -49,7 +49,9 @@ See [this query](https://github.com/Azure/azure-functions-nodejs-library/issues?
 We've heard the feedback and we know this is a high priority, but at the same time this is a big item and we realistically don't think we'll be able to release anything within the timeline of this roadmap. For now, we plan to get the ball rolling and work on some prototypes.
 
 - [ ] Prototype stream support for non-HTTP triggers using Azure SDK type bindings
+    - Based on [.NET Isolated #1081](https://github.com/Azure/azure-functions-dotnet-worker/issues/1081)
 - [ ] Prototype stream support for HTTP triggers
+    - Based on [.NET Isolated #1387](https://github.com/Azure/azure-functions-dotnet-worker/issues/1387)
 
 ## Durable Functions
 
