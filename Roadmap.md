@@ -36,7 +36,7 @@ We are roughly targeting preview for August 2023 and GA for November 2023.
 
 ## New programming model
 
-It's a bit too soon to predict the GA date, but we would roughly guess late summer or fall of 2023.
+We plan to announce GA in August at the very earliest, but could easily be September or October.
 
 See [this query](https://github.com/Azure/azure-functions-nodejs-library/issues?q=is%3Aissue+is%3Aopen+label%3A%22GA+blocker%22) to track GA work items.
 
