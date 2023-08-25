@@ -23,22 +23,20 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 ## Node 20
 
-We are roughly targeting preview for August 2023 and GA for November 2023.
+We are targeting preview for September 2023 (almost there!) and GA for November 2023.
 
 - [x] Add support in the worker
 - [ ] :runner: Add support for Windows in Azure
 - [ ] :runner: Add support for Linux in Azure
-- [ ] Add Node 20 as an option in tooling (VS Code, portal, core tools, az cli)
+- [ ] :runner: Add Node 20 as an option in tooling (VS Code, portal, core tools, az cli)
 - [ ] Announce public preview
-- [ ] Ensure existing performance optimizations also apply for Node 18 apps in Azure
+- [ ] :runner: Ensure existing performance optimizations also apply for Node 18 apps in Azure
 - [ ] Roll out LTS version of Node.js
 - [ ] Announce GA
 
 ## New programming model
 
-We plan to announce GA in August at the very earliest, but could easily be September or October.
-
-See [this query](https://github.com/Azure/azure-functions-nodejs-library/issues?q=is%3Aissue+is%3Aopen+label%3A%22GA+blocker%22) to track GA work items.
+We are so close to announcing GA! Best estimate right now is September 2023
 
 ## Hook support
 
