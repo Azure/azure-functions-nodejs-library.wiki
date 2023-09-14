@@ -23,7 +23,7 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 ## Node 20
 
-We are targeting preview for September 2023 (almost there!) and GA for November 2023.
+We are targeting GA for November 2023.
 
 - [x] Add support in the worker
 - [x] Add support for Windows in Azure
@@ -44,7 +44,7 @@ See [this query](https://github.com/Azure/azure-functions-nodejs-library/issues?
 
 ## Stream support
 
-We've heard the feedback and we know this is a high priority, but at the same time this is a big item and we realistically don't think we'll be able to release anything within the timeline of this roadmap. For now, we plan to get the ball rolling and work on some prototypes.
+We've heard the feedback and we know this is a high priority, but at the same time this is a big item and we don't have any estimates for a timeline yet. We should be starting work soon!
 
 - [ ] Prototype stream support for non-HTTP triggers [#99](https://github.com/Azure/azure-functions-nodejs-library/issues/99)
     - Based on [.NET Isolated #1081](https://github.com/Azure/azure-functions-dotnet-worker/issues/1081)
