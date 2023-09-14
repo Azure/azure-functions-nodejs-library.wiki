@@ -29,7 +29,7 @@ We are targeting preview for September 2023 (almost there!) and GA for November 
 - [x] Add support for Windows in Azure
 - [x] Add support for Linux in Azure
 - [x] Add Node 20 as an option in tooling (VS Code, portal, core tools, az cli)
-- [x] Announce public preview: https://twitter.com/AzureFunctions/status/1702404087889662097
+- [x] [Announce public preview](https://twitter.com/AzureFunctions/status/1702404087889662097) 🎉
 - [ ] :runner: Ensure existing performance optimizations also apply for Node 20 apps in Azure
 - [ ] Roll out LTS version of Node.js
 - [ ] Announce GA
