@@ -26,11 +26,11 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 We are targeting preview for September 2023 (almost there!) and GA for November 2023.
 
 - [x] Add support in the worker
-- [ ] :runner: Add support for Windows in Azure
-- [ ] :runner: Add support for Linux in Azure
-- [ ] :runner: Add Node 20 as an option in tooling (VS Code, portal, core tools, az cli)
-- [ ] Announce public preview
-- [ ] :runner: Ensure existing performance optimizations also apply for Node 18 apps in Azure
+- [x] Add support for Windows in Azure
+- [x] Add support for Linux in Azure
+- [x] Add Node 20 as an option in tooling (VS Code, portal, core tools, az cli)
+- [x] Announce public preview: https://twitter.com/AzureFunctions/status/1702404087889662097
+- [ ] :runner: Ensure existing performance optimizations also apply for Node 20 apps in Azure
 - [ ] Roll out LTS version of Node.js
 - [ ] Announce GA
 
