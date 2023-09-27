@@ -36,7 +36,7 @@ We are targeting GA for November 2023.
 
 ## New programming model
 
-We are so close to announcing GA! Best estimate right now is September 2023
+We announced GA! 🎉 Read more in our [blog post](https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-functions-node-js-v4-programming-model-is-generally/ba-p/3929217).
 
 ## Hook support
 
