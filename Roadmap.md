@@ -23,7 +23,7 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 ## Node 20
 
-We are targeting GA for November 2023.
+We are targeting GA for March 2024. This is later than we would like, but the primary delay is the rollout of performance optimizations that we consider required for a GA-quality experience.
 
 - [x] Add support in the worker
 - [x] Add support for Windows in Azure
@@ -44,13 +44,9 @@ See [this query](https://github.com/Azure/azure-functions-nodejs-library/issues?
 
 ## Stream support
 
-We've heard the feedback and we know this is a high priority, but at the same time this is a big item and we don't have any estimates for a timeline yet. We should be starting work soon!
+We estimate public preview for spring 2024.
 
-- [ ] Prototype stream support for non-HTTP triggers [#99](https://github.com/Azure/azure-functions-nodejs-library/issues/99)
+- [ ] Stream support for non-HTTP triggers [#99](https://github.com/Azure/azure-functions-nodejs-library/issues/99)
     - Based on [.NET Isolated #1081](https://github.com/Azure/azure-functions-dotnet-worker/issues/1081)
-- [ ] Prototype stream support for HTTP triggers [#97](https://github.com/Azure/azure-functions-nodejs-library/issues/97)
+- [ ] Stream support for HTTP triggers [#97](https://github.com/Azure/azure-functions-nodejs-library/issues/97)
     - Based on [.NET Isolated #1387](https://github.com/Azure/azure-functions-dotnet-worker/issues/1387)
-
-## Durable Functions
-
-This section is a work in progress
