@@ -23,7 +23,7 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 ## Node 20
 
-We are targeting GA for March 2024. This is later than we would like, but the primary delay is the rollout of performance optimizations that we consider required for a GA-quality experience.
+We're targeting GA for March 2024, which is admittedly later than we'd like. The primary delay is the rollout of performance optimizations that we consider required for a GA-quality experience.
 
 - [x] Add support in the worker
 - [x] Add support for Windows in Azure
