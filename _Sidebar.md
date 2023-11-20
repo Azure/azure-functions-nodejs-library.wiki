@@ -1,5 +1,4 @@
 - [Overview](https://github.com/Azure/azure-functions-nodejs-library#readme)
 - Roadmaps
-  - [Current](https://github.com/Azure/azure-functions-nodejs-library/wiki/Roadmap)
   - [2023](https://github.com/Azure/azure-functions-nodejs-library/wiki/2023-Roadmap)
   - [2022](https://github.com/Azure/azure-functions-nodejs-library/wiki/2022-Roadmap)
