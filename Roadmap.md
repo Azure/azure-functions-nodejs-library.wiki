@@ -13,7 +13,7 @@ Legend of annotations:
 
 NOTE: Stretch goals are features unlikely to make the "public preview" phase within a larger theme and/or features unlikely to happen within 6-12 months.
 
-## Themes for 2023
+## Themes for 2023-2024
 
 - Node 20 [#654](https://github.com/Azure/azure-functions-nodejs-worker/issues/654)
 - GA the [new programming model](https://aka.ms/azFuncNodeV4)
