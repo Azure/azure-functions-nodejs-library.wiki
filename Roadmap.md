@@ -40,7 +40,7 @@ We announced GA! 🎉 Read more in our [blog post](https://techcommunity.microso
 ## Hook support
 
 - [x] Add hook support to programming model v4. Released in [v4.1.0](https://github.com/Azure/azure-functions-nodejs-library/releases/tag/v4.1.0)
-- [ ] Document hook support (For now you can see sample code [here](https://github.com/Azure/azure-functions-nodejs-e2e-tests/blob/main/app/v4/src/index.ts))
+- [x] Document hook support. See [here](https://learn.microsoft.com/azure/azure-functions/functions-reference-node?tabs=javascript%2Cwindows%2Cazure-cli&pivots=nodejs-model-v4#hooks)
 
 ## Stream support
 
