@@ -28,6 +28,10 @@ Follow these instructions to unofficially try out http stream support. We antici
 
 3. That's it! The existing `HttpRequest` and `HttpResponse` body types in programming model v4 already support streams.
 
+## Known issues
+
+The `request.params` object will be an empty object. The suggested workaround is to manually parse the `request.url` property.
+
 ## Example code
 
 This example function receives an http stream request and logs the progress:
@@ -64,8 +68,3 @@ function convertToMb(bytes: number) {
     return Math.round(bytes / 1024 / 1024);
 }
 ```
-
-
-## Known issues
-
-The `request.params` object will be an empty object. The suggested workaround is to manually parse the `request.url` property.
