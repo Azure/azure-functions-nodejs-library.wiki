@@ -4,7 +4,7 @@ Follow these instructions to unofficially try out http stream support. We antici
 
 - Version 4 of the Node.js programming model. Learn more about the differences between v3 and v4 in the [migration guide](https://learn.microsoft.com/azure/azure-functions/functions-node-upgrade-v4).
 - If running in Azure, version 4.28 of the [Azure Functions runtime](https://learn.microsoft.com/azure/azure-functions/functions-versions) which finished rolling out in January 2024.
-- If running locally, version TBD of Azure Functions Core Tools, released in February 2024.
+- If running locally, version TBD of Azure Functions Core Tools, which should be released soon.
 
 ## Steps
 
