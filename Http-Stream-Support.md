@@ -1,0 +1,71 @@
+Follow these instructions to unofficially try out http stream support. We anticipate an official preview announcement in February or March of 2024.
+
+## Prerequisites
+
+- Version 4 of the Node.js programming model. Learn more about the differences between v3 and v4 in the [migration guide](https://learn.microsoft.com/azure/azure-functions/functions-node-upgrade-v4).
+- If running in Azure, version 4.28 of the [Azure Functions runtime](https://learn.microsoft.com/azure/azure-functions/functions-versions) which finished rolling out in January 2024.
+- If running locally, version TBD of Azure Functions Core Tools, released in February 2024.
+
+## Steps
+
+1. Install the latest insiders build of the `@azure/functions` package using [these instructions](https://github.com/Azure/azure-functions-nodejs-library/wiki/Install-Insiders-Build). NOTE: Once we have the official preview announcement, this will no longer be required.
+2. If you plan to stream large amounts of data, adjust the [app setting](https://learn.microsoft.com/azure/azure-functions/functions-app-settings#functions_request_body_size_limit) `FUNCTIONS_REQUEST_BODY_SIZE_LIMIT` in Azure or in your `local.settings.json` file. The default value is `104857600`, aka limiting your request to 100mb maximum.
+2. Add the following code to your app. Any file included by your [main field](https://learn.microsoft.com/azure/azure-functions/functions-reference-node?tabs=javascript%2Cwindows%2Cazure-cli&pivots=nodejs-model-v4#registering-a-function) would technically work.
+
+    ### TypeScript
+    ```typescript
+    import { app } from '@azure/functions';
+    
+    app.setup({ enableHttpStream: true });
+    ```
+    
+    ### JavaScript
+    ```javascript
+    const { app } = require('@azure/functions');
+    
+    app.setup({ enableHttpStream: true });
+    ```
+
+3. That's it! The existing `HttpRequest` and `HttpResponse` body types in programming model v4 already support streams.
+
+## Example code
+
+This example function receives an http stream request and logs the progress:
+
+```typescript
+import { app, HttpRequest, HttpResponseInit, InvocationContext } from '@azure/functions';
+
+export async function httpStreamWithProgress(
+    request: HttpRequest,
+    context: InvocationContext
+): Promise<HttpResponseInit> {
+    let bytesReceived = 0;
+    const logIntervalMs = 500;
+    let nextLogTime = Date.now();
+    for await (const chunk of request.body) {
+        if (Date.now() > nextLogTime) {
+            nextLogTime = Date.now() + logIntervalMs;
+            context.log(`Progress: ${convertToMb(bytesReceived)}mb`);
+        }
+
+        bytesReceived += chunk.length;
+    }
+
+    return { body: `Received ${convertToMb(bytesReceived)}mb` };
+}
+
+app.http('httpStreamWithProgress', {
+    methods: ['GET', 'POST'],
+    authLevel: 'anonymous',
+    handler: httpStreamWithProgress,
+});
+
+function convertToMb(bytes: number) {
+    return Math.round(bytes / 1024 / 1024);
+}
+```
+
+
+## Known issues
+
+The `request.params` object will be an empty object. The suggested workaround is to manually parse the `request.url` property.
