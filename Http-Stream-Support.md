@@ -1,4 +1,4 @@
-Follow these instructions to unofficially try out http stream support. We anticipate an official preview announcement in February or March of 2024.
+Follow these instructions to unofficially try out http stream support. We anticipate an official preview announcement in Spring of 2024.
 
 ## Prerequisites
 
