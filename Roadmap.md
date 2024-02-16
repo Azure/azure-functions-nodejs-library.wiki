@@ -46,7 +46,5 @@ We announced GA! 🎉 Read more in our [blog post](https://techcommunity.microso
 
 We estimate public preview for HTTP streams in February or March of 2024.
 
-- [ ] Stream support for non-HTTP triggers [#99](https://github.com/Azure/azure-functions-nodejs-library/issues/99)
-    - Based on [.NET Isolated #1081](https://github.com/Azure/azure-functions-dotnet-worker/issues/1081)
-- [ ] Stream support for HTTP triggers [#97](https://github.com/Azure/azure-functions-nodejs-library/issues/97)
-    - Based on [.NET Isolated #1387](https://github.com/Azure/azure-functions-dotnet-worker/issues/1387)
+- [ ] :runner: Stream support for non-HTTP triggers [#99](https://github.com/Azure/azure-functions-nodejs-library/issues/99)
+- [ ] :runner: Stream support for HTTP triggers [#97](https://github.com/Azure/azure-functions-nodejs-library/issues/97)
