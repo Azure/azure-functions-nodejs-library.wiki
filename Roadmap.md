@@ -44,7 +44,9 @@ We announced GA! 🎉 Read more in our [blog post](https://techcommunity.microso
 
 ## Stream support
 
-We estimate public preview for HTTP streams in February or March of 2024.
+We estimate GA for HTTP streams in late spring or early summer of 2024.
 
+- HTTP streams [#97](https://github.com/Azure/azure-functions-nodejs-library/issues/97).
+  - [x] We announced preview! 🎉 Learn more in our [blog post](https://aka.ms/AzFuncNodeHttpStreams)
+  - [ ] :runner: GA support
 - [ ] :runner: Stream support for non-HTTP triggers [#99](https://github.com/Azure/azure-functions-nodejs-library/issues/99)
-- [ ] :runner: Stream support for HTTP triggers [#97](https://github.com/Azure/azure-functions-nodejs-library/issues/97)
