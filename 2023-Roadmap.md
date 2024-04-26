@@ -30,8 +30,8 @@ We're targeting GA for March 2024, which is admittedly later than we'd like. The
 - [x] Add Node 20 as an option in tooling (VS Code, portal, core tools, az cli)
 - [x] [Announce public preview](https://twitter.com/AzureFunctions/status/1702404087889662097) 🎉
 - [x] Roll out LTS version of Node.js
-- [ ] :runner: Ensure existing performance optimizations also apply for Node 20 apps in Azure
-- [ ] Announce GA
+- [x] Ensure existing performance optimizations also apply for Node 20 apps in Azure
+- [x] [Announce GA](https://twitter.com/AzureFunctions/status/1765886564184584269)
 
 ## New programming model
 
