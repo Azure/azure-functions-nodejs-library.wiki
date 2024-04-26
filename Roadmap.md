@@ -22,7 +22,7 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 ## Node 22
 
-We're targeting preview between August and September 2024. We're targeting GA between November 2024 and February 2025. We'll narrow these dates down as we get closer.
+We're targeting preview between August and September of 2024. We're targeting GA between November 2024 and February 2025. We'll narrow these dates down as we get closer.
 
 - [ ] Add support in the worker
 - [ ] Add support for Windows in Azure
