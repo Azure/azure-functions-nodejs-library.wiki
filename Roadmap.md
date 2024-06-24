@@ -35,11 +35,7 @@ We're targeting preview between August and September of 2024. We're targeting GA
 
 ## Streams
 
-We estimate GA for HTTP streams in May of 2024.
-
-- [ ] :runner: HTTP streams [#97](https://github.com/Azure/azure-functions-nodejs-library/issues/97).
-  - [x] We announced preview! 🎉 Learn more in our [blog post](https://aka.ms/AzFuncNodeHttpStreams)
-  - [ ] :runner: GA support
+- [x] :runner: HTTP streams [#97](https://github.com/Azure/azure-functions-nodejs-library/issues/97)
 - [ ] :runner: Blob streams [#99](https://github.com/Azure/azure-functions-nodejs-library/issues/99)
 
 ## Logging
