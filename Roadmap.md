@@ -24,7 +24,7 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 We're targeting preview between August and September of 2024. We're targeting GA between November 2024 and February 2025. We'll narrow these dates down as we get closer.
 
-- [ ] Add support in the worker
+- [x] Add support in the worker
 - [ ] Add support for Windows in Azure
 - [ ] Add support for Linux in Azure
 - [ ] Add Node 22 as an option in tooling (VS Code, portal, core tools, az cli)
