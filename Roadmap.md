@@ -35,7 +35,7 @@ We're targeting preview between August and September of 2024. We're targeting GA
 
 ## Streams
 
-- [x] :runner: HTTP streams [#97](https://github.com/Azure/azure-functions-nodejs-library/issues/97)
+- [x] HTTP streams [#97](https://github.com/Azure/azure-functions-nodejs-library/issues/97). We announced GA! 🎉 Learn more in our [blog post](https://aka.ms/azfuncnodehttpstreams)
 - [ ] :runner: Blob streams [#99](https://github.com/Azure/azure-functions-nodejs-library/issues/99)
 
 ## Logging
