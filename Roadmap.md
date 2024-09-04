@@ -22,7 +22,7 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 ## Node 22
 
-We're targeting preview between August and September of 2024. We're targeting GA between November 2024 and February 2025. We'll narrow these dates down as we get closer.
+We're targeting preview in late September of 2024. We're targeting GA between November 2024 and February 2025. We'll narrow these dates down as we get closer.
 
 - [x] Add support in the worker
 - [ ] Add support for Windows in Azure
@@ -40,10 +40,6 @@ We're targeting preview between August and September of 2024. We're targeting GA
 
 ## Logging
 
-- [ ] :runner: Open Telemetry [#245](https://github.com/Azure/azure-functions-nodejs-library/issues/245)
+- [x] Open Telemetry [#245](https://github.com/Azure/azure-functions-nodejs-library/issues/245)
 - [ ] Agent-based monitoring for App Insights [worker#523](https://github.com/Azure/azure-functions-nodejs-worker/issues/523)
 - [ ] Show worker logs in App Insights [host#9360](https://github.com/Azure/azure-functions-host/issues/9360)
-
-## SDK Types
-
-We'll add more details about this soon
