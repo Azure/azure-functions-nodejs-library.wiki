@@ -22,11 +22,11 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 
 ## Node 22
 
-We're targeting preview in late September of 2024. We're targeting GA between November 2024 and February 2025. We'll narrow these dates down as we get closer.
+We're targeting preview in October of 2024. We're targeting GA in spring of 2025. We'll narrow these dates down as we get closer.
 
 - [x] Add support in the worker
-- [ ] Add support for Windows in Azure
-- [ ] Add support for Linux in Azure
+- [x] Add support for Windows in Azure
+- [x] Add support for Linux in Azure
 - [ ] Add Node 22 as an option in tooling (VS Code, portal, core tools, az cli)
 - [ ] Announce public preview
 - [ ] Roll out LTS version of Node.js
