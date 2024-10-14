@@ -27,7 +27,7 @@ We're targeting preview in October of 2024. We're targeting GA in spring of 2025
 - [x] Add support in the worker
 - [x] Add support for Windows in Azure
 - [x] Add support for Linux in Azure
-- [ ] Add Node 22 as an option in tooling (VS Code, portal, core tools, az cli)
+- [x] Add Node 22 as an option in tooling (VS Code, portal, core tools, az cli)
 - [ ] Announce public preview
 - [ ] Roll out LTS version of Node.js
 - [ ] Ensure existing performance optimizations also apply for Node 22 apps in Azure
