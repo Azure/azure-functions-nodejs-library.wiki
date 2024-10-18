@@ -18,11 +18,10 @@ NOTE: Stretch goals are features unlikely to make the "public preview" phase wit
 - Node 22 [#252](https://github.com/Azure/azure-functions-nodejs-library/issues/252)
 - Streams
 - Logging
-- SDK types
 
 ## Node 22
 
-We're targeting preview in October of 2024. We're targeting GA in spring of 2025. We'll narrow these dates down as we get closer.
+We're targeting preview in October of 2024. We're targeting GA in spring of 2025.
 
 - [x] Add support in the worker
 - [x] Add support for Windows in Azure
@@ -36,10 +35,9 @@ We're targeting preview in October of 2024. We're targeting GA in spring of 2025
 ## Streams
 
 - [x] HTTP streams [#97](https://github.com/Azure/azure-functions-nodejs-library/issues/97). We announced GA! 🎉 Learn more in our [blog post](https://aka.ms/azfuncnodehttpstreams)
-- [ ] :runner: Blob streams [#99](https://github.com/Azure/azure-functions-nodejs-library/issues/99)
+- [ ] Blob streams [#99](https://github.com/Azure/azure-functions-nodejs-library/issues/99)
 
 ## Logging
 
 - [x] Open Telemetry [#245](https://github.com/Azure/azure-functions-nodejs-library/issues/245)
-- [ ] Agent-based monitoring for App Insights [worker#523](https://github.com/Azure/azure-functions-nodejs-worker/issues/523)
 - [ ] Show worker logs in App Insights [host#9360](https://github.com/Azure/azure-functions-host/issues/9360)
