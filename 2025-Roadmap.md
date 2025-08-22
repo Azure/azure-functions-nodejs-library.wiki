@@ -41,7 +41,7 @@ Please share any feedback or let us know if any of the Node items need adjustmen
 
 - [ ] **Node 24 Language Support – Windows**  
   - 📅 Target: Q4 2025 (December)  
-  - Notes: Dependency on Antares  
+  - Notes: Dependency on Infra which is slower with deployment than linux
   - Subtasks:  
     - [x] Add support in the worker  
     - [ ] Add support for Windows in Azure  
@@ -61,11 +61,8 @@ Please share any feedback or let us know if any of the Node items need adjustmen
 
 - [ ] **Realtime RAG 
   - 📅 Target: Q4 2025 (December)  
-  - Notes: High Priority AI feature – Eamon O’Reilly to spec it  
+  - Notes: High Priority AI feature 
 
 - [ ] **CosmosDB SDK Binding**  
   - 📅 Target: Q4 2025 (December)  
   - Notes: Low Priority  
-
-- [ ] **Blob SDK Binding**  
-  - 📅 Target: Q4 2025 (December)  
