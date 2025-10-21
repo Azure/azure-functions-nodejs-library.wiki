@@ -31,9 +31,8 @@ Please share any feedback or let us know if any of the Node items need adjustmen
   - 📅 Target: Q4 2025 (September)  
   - Subtasks:  
     - [x] Add support in the worker  
-    - [ ] Add support for Windows in Azure  
     - [x] Add support for Linux in Azure  
-    - [ ] Add Node 20 as an option in tooling (VS Code, portal, core tools, az cli)  
+    - [ ] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
     - [ ] Announce public preview 🎉  
     - [ ] Roll out LTS version of Node.js  
     - [ ] Ensure existing performance optimizations also apply for Node 20 apps in Azure  
@@ -44,8 +43,7 @@ Please share any feedback or let us know if any of the Node items need adjustmen
   - Notes: Dependency on Infra which is slower with deployment than linux
   - Subtasks:  
     - [x] Add support in the worker  
-    - [ ] Add support for Windows in Azure  
-    - [ ] Add support for Linux in Azure  
+    - [x] Add support for Windows in Azure  
     - [ ] Add Node 20 as an option in tooling (VS Code, portal, core tools, az cli)  
     - [ ] Announce public preview 🎉  
     - [ ] Roll out LTS version of Node.js  
