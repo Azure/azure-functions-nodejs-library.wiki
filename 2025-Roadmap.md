@@ -15,7 +15,7 @@ Please share any feedback or let us know if any of the Node items need adjustmen
 - [ ] **MCP Tool Trigger**  
   - 📅 Target: Q2 2025 (May)  
     - [x] Announce public preview 🎉  https://github.com/Azure-Samples/remote-mcp-functions-typescript
-    - [ ] Announce GA  
+    - [x] Announce GA  
 
 - [ ] **Blob SDK Binding**  
   - 📅 Target: Q3 2025 (September)  
@@ -32,8 +32,8 @@ Please share any feedback or let us know if any of the Node items need adjustmen
   - Subtasks:  
     - [x] Add support in the worker  
     - [x] Add support for Linux in Azure  
-    - [ ] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
-    - [ ] Announce public preview 🎉  
+    - [x] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
+    - [x] Announce public preview 🎉  
     - [ ] Roll out LTS version of Node.js  
     - [ ] Ensure existing performance optimizations also apply for Node 20 apps in Azure  
     - [ ] Announce GA  
@@ -44,8 +44,8 @@ Please share any feedback or let us know if any of the Node items need adjustmen
   - Subtasks:  
     - [x] Add support in the worker  
     - [x] Add support for Windows in Azure  
-    - [ ] Add Node 20 as an option in tooling (VS Code, portal, core tools, az cli)  
-    - [ ] Announce public preview 🎉  
+    - [x] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
+    - [x] Announce public preview 🎉  
     - [ ] Roll out LTS version of Node.js  
     - [ ] Ensure existing performance optimizations also apply for Node 20 apps in Azure  
     - [ ] Announce GA  
