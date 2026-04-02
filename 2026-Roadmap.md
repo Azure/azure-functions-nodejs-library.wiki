@@ -1,0 +1,92 @@
+# Node.js Functions Planning – 2025 of Year
+
+Our roadmap is an open and honest plan for the next 6-12 months. We continuously tune the plan based on feedback and we will provide more detail in each of our monthly milestones. We do our best to estimate timelines, but in return we ask for patience and understanding as the timelines can often change during execution of a feature. We plan to cut a new roadmap roughly annually and archive the old roadmap for historical purposes.
+
+This will help drive transparency and keep stakeholders informed of progress.  
+
+Please share any feedback or let us know if any of the Node items need adjustment.
+
+---
+
+## 📌 Key Features & Deliverables
+
+### P0 – High Priority
+
+- [ ] **MCP Apps and MCP Resource Trigger**  
+  - 📅 Target: Q1 2026 (March)  
+    - [x] Announce public preview 🎉  https://github.com/Azure-Samples/remote-mcp-functions-typescript
+    - [x] Announce GA  
+
+- [ ] **Blob SDK Binding**  
+  - 📅 Target: Q1 2026 (February)  
+    - [x] Announce GA 🎉  https://github.com/Azure-Samples/azure-functions-blob-sdk-bindings-nodejs/
+
+- [ ] **ServiceBus Binding with Partial Batch Failures**  
+  - 📅 Target: Q1 2026 (February)  
+    - [x] Announce GA 🎉  https://github.com/Azure-Samples/azure-functions-servicebus-sdk-bindings-nodejs/
+
+- [ ] **Node 24 GA Language Support – Linux**  
+  - 📅 Target: Q2 2026 (May) **DELAYED ** 
+  - Subtasks:  
+    - [x] Add support in the worker  
+    - [x] Add support for Linux in Azure  
+    - [x] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
+    - [x] Announce public preview 🎉  
+    - [x] Roll out LTS version of Node.js  
+    - [x] Ensure existing performance optimizations also apply for Node 24 apps in Azure  
+    - [ ] Remote Build with Node Functions Apps - Oryx
+    - [ ] Announce GA  
+
+- [ ] **Node 24 Language Support – Windows**  
+  - 📅 Target: Q4 2025 (May)  **DELAYED **
+  - Notes: Dependency on Infra which is slower with deployment than linux
+  - Subtasks:  
+    - [x] Add support in the worker  
+    - [x] Add support for Windows in Azure  
+    - [x] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
+    - [x] Announce public preview 🎉  
+    - [x] Roll out LTS version of Node.js  
+    - [x] Ensure existing performance optimizations also apply for Node 20 apps in Azure  
+    - [ ] Remote Build with Node Functions Apps - Oryx
+    - [ ] Announce GA  
+
+- [ ] **Node 26 Preview Language Support – Linux**  
+  - 📅 Target: Q4 2025 (September)  
+  - Subtasks:  
+    - [ ] Add support in the worker  
+    - [ ] Add support for Linux in Azure  
+    - [ ] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
+    - [ ] Announce public preview 🎉  
+    - [ ] Roll out LTS version of Node.js  
+    - [ ] Ensure existing performance optimizations also apply for Node 24 apps in Azure  
+    - [ ] Remote Build with Node Functions Apps - Oryx
+    - [ ] Announce GA  
+
+- [ ] **Node 26 Preview Language Support – Windows**  
+  - 📅 Target: Q4 2025 (December)  
+  - Notes: Dependency on Infra which is slower with deployment than linux
+  - Subtasks:  
+    - [ ] Add support in the worker  
+    - [ ] Add support for Windows in Azure  
+    - [ ] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
+    - [ ] Announce public preview 🎉  
+    - [ ] Roll out LTS version of Node.js  
+    - [ ] Ensure existing performance optimizations also apply for Node 20 apps in Azure  
+    - [ ] Remote Build with Node Functions Apps - Oryx
+    - [ ] Announce GA  
+
+
+---
+
+### P2 – Medium / Lower Priority
+
+- [ ] **EventHub SDK Binding**  
+  - 📅 Target: Q4 2025 (December)  
+
+- [ ] **Realtime RAG 
+  - 📅 Target: Q4 2025 (December)  
+  - Notes: High Priority AI feature 
+
+- [ ] **CosmosDB SDK Binding**  
+  - 📅 Target: Q4 2025 (December)  
+  - Notes: Low Priority  
