@@ -85,7 +85,7 @@ Please share any feedback or let us know if any of the Node items need adjustmen
 
 ---
 
-### P2 – Medium / Lower Priority
+### P1 – Medium / Lower Priority
 
 - [ ] **EventHub SDK Binding**  
   - 📅 Target: Q4 2025 (December)  
