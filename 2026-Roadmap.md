@@ -1,6 +1,6 @@
 # Node.js Functions Planning – 2025 of Year
 
-Our roadmap is an open and honest plan for the next 6-12 months. We continuously tune the plan based on feedback and we will provide more detail in each of our monthly milestones. We do our best to estimate timelines, but in return we ask for patience and understanding as the timelines can often change during execution of a feature. We plan to cut a new roadmap roughly annually and archive the old roadmap for historical purposes.
+Our roadmap is an open and plan for the next 6-12 months. We continuously tune the plan based on feedback and we will provide more detail in each of our monthly milestones. We do our best to estimate timelines, but in return we ask for patience and understanding as the timelines can often change during execution of a feature. We plan to cut a new roadmap roughly annually and archive the old roadmap for historical purposes.
 
 This will help drive transparency and keep stakeholders informed of progress.  
 
@@ -24,6 +24,13 @@ Please share any feedback or let us know if any of the Node items need adjustmen
 - [ ] **ServiceBus Binding with Partial Batch Failures**  
   - 📅 Target: Q1 2026 (February)  
     - [x] Announce GA 🎉  https://github.com/Azure-Samples/azure-functions-servicebus-sdk-bindings-nodejs/
+    - [Partial Failure Handling](https://techcommunity.microsoft.com/blog/appsonazureblog/take-control-of-every-message-partial-failure-handling-for-service-bus-triggers-/4504893)
+
+- [ ] **Connectors Support for NodeJs**  Azure Functions Connectors let customers react to events from Microsoft 365/SaaS apps with secure, managed OAuth typed triggers/actions while keeping true serverless scale-to-zero.  
+  - 📅 Preview Target: Q2 2026 (June)  
+    - [x] Preview Annoucement and Samples
+  - 📅 GA Target: Q2 2026 (August)  
+     - [ ] GA 
 
 - [ ] **Node 24 GA Language Support – Linux**  
   - 📅 Target: Q2 2026 (May) **DELAYED ** 
