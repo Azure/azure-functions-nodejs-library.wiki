@@ -28,24 +28,24 @@ Please share any feedback or let us know if any of the Node items need adjustmen
 
 - [ ] **Connectors Support for NodeJs**  Azure Functions Connectors let customers react to events from Microsoft 365/SaaS apps with secure, managed OAuth typed triggers/actions while keeping true serverless scale-to-zero.  
   - 📅 Preview Target: Q2 2026 (June)  
-    - [x] Preview Annoucement and Samples
+    - [ ] Preview Annoucement and Samples
   - 📅 GA Target: Q2 2026 (August)  
      - [ ] GA 
 
-- [ ] **Node 24 GA Language Support – Linux**  
-  - 📅 Target: Q2 2026 (May) **DELAYED ** 
+- [ ] **Node 24 GA Language Support – Linux**     [**DELAYED**]
+  - 📅 Target: ~~Q1 2026 (January)~~ Q2 2026 (May) **DELAYED**
   - Subtasks:  
     - [x] Add support in the worker  
     - [x] Add support for Linux in Azure  
     - [x] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
     - [x] Announce public preview 🎉  
     - [x] Roll out LTS version of Node.js  
-    - [x] Ensure existing performance optimizations also apply for Node 24 apps in Azure  
+    - [x] Ensure existing performance optimizations and platform image caching available in all regions.  
     - [ ] Remote Build with Node Functions Apps - Oryx
     - [ ] Announce GA  
 
-- [ ] **Node 24 Language Support – Windows**  
-  - 📅 Target: Q4 2025 (May)  **DELAYED **
+- [ ] **Node 24 Language Support – Windows**   [**DELAYED**]
+  - 📅 Target: ~~Q1 2026 (January)~~ Q2 2026 (May)
   - Notes: Dependency on Infra which is slower with deployment than linux
   - Subtasks:  
     - [x] Add support in the worker  
@@ -53,24 +53,24 @@ Please share any feedback or let us know if any of the Node items need adjustmen
     - [x] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
     - [x] Announce public preview 🎉  
     - [x] Roll out LTS version of Node.js  
-    - [x] Ensure existing performance optimizations also apply for Node 20 apps in Azure  
+    - [x] Ensure existing performance optimizations and platform image caching available in all regions.  
     - [ ] Remote Build with Node Functions Apps - Oryx
     - [ ] Announce GA  
 
 - [ ] **Node 26 Preview Language Support – Linux**  
-  - 📅 Target: Q4 2025 (September)  
+  - 📅 Target: Q4 2026 (October)  
   - Subtasks:  
     - [ ] Add support in the worker  
     - [ ] Add support for Linux in Azure  
     - [ ] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
     - [ ] Announce public preview 🎉  
     - [ ] Roll out LTS version of Node.js  
-    - [ ] Ensure existing performance optimizations also apply for Node 24 apps in Azure  
+    - [ ] Ensure existing performance optimizations and platform image caching available in all regions.  
     - [ ] Remote Build with Node Functions Apps - Oryx
     - [ ] Announce GA  
 
 - [ ] **Node 26 Preview Language Support – Windows**  
-  - 📅 Target: Q4 2025 (December)  
+  - 📅 Target: Q4 2026 (October)  
   - Notes: Dependency on Infra which is slower with deployment than linux
   - Subtasks:  
     - [ ] Add support in the worker  
@@ -78,7 +78,7 @@ Please share any feedback or let us know if any of the Node items need adjustmen
     - [ ] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
     - [ ] Announce public preview 🎉  
     - [ ] Roll out LTS version of Node.js  
-    - [ ] Ensure existing performance optimizations also apply for Node 20 apps in Azure  
+    - [ ] Ensure existing performance optimizations and platform image caching available in all regions.  
     - [ ] Remote Build with Node Functions Apps - Oryx
     - [ ] Announce GA  
 
@@ -90,10 +90,8 @@ Please share any feedback or let us know if any of the Node items need adjustmen
 - [ ] **EventHub SDK Binding**  
   - 📅 Target: Q4 2025 (December)  
 
-- [ ] **Realtime RAG 
-  - 📅 Target: Q4 2025 (December)  
-  - Notes: High Priority AI feature 
-
 - [ ] **CosmosDB SDK Binding**  
   - 📅 Target: Q4 2025 (December)  
-  - Notes: Low Priority  
+
+- [ ] **ExpressJS Support**  
+  - 📅 Target: Q4 2025 (December)  
