@@ -1,4 +1,4 @@
-# Node.js Functions Planning – 2025 of Year
+# Node.js Functions Planning – 2026 of Year
 
 Our roadmap is an open and plan for the next 6-12 months. We continuously tune the plan based on feedback and we will provide more detail in each of our monthly milestones. We do our best to estimate timelines, but in return we ask for patience and understanding as the timelines can often change during execution of a feature. We plan to cut a new roadmap roughly annually and archive the old roadmap for historical purposes.
 
@@ -88,10 +88,10 @@ Please share any feedback or let us know if any of the Node items need adjustmen
 ### P1 – Medium / Lower Priority
 
 - [ ] **EventHub SDK Binding**  
-  - 📅 Target: Q4 2025 (December)  
+  - 📅 Target: Q4 2026 (December)  
 
 - [ ] **CosmosDB SDK Binding**  
-  - 📅 Target: Q4 2025 (December)  
+  - 📅 Target: Q4 2026 (December)  
 
 - [ ] **ExpressJS Support**  
-  - 📅 Target: Q4 2025 (December)  
+  - 📅 Target: Q4 2026 (December)  
