@@ -21,10 +21,15 @@ Please share any feedback or let us know if any of the Node items need adjustmen
   - 📅 Target: Q1 2026 (February)  
     - [x] Announce GA 🎉  https://github.com/Azure-Samples/azure-functions-blob-sdk-bindings-nodejs/
 
-- [ ] **ServiceBus Binding with Partial Batch Failures**  
+- [ ] **ServiceBus Binding with Partial Batch Failures**   - ServiceBusQueue Trigger 
   - 📅 Target: Q1 2026 (February)  
     - [x] Announce GA 🎉  https://github.com/Azure-Samples/azure-functions-servicebus-sdk-bindings-nodejs/
     - [Partial Failure Handling](https://techcommunity.microsoft.com/blog/appsonazureblog/take-control-of-every-message-partial-failure-handling-for-service-bus-triggers-/4504893)
+
+- [ ] **ServiceBus Binding with Partial Batch Failures** - ServiceBusTopic Trigger 
+  - 📅 Target: Q1 2026 (February)  
+    - [] Announce GA 🎉  https://github.com/Azure-Samples/azure-functions-servicebus-sdk-bindings-nodejs/
+    - Sample
 
 - [ ] **Connectors Support for NodeJs**  Azure Functions Connectors let customers react to events from Microsoft 365/SaaS apps with secure, managed OAuth typed triggers/actions while keeping true serverless scale-to-zero.  
   - 📅 Preview Target: Q2 2026 (June)  
