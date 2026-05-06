@@ -17,6 +17,16 @@ Please share any feedback or let us know if any of the Node items need adjustmen
     - [x] Announce public preview 🎉  https://github.com/Azure-Samples/remote-mcp-functions-typescript
     - [x] Announce GA  
 
+- [ ] **MCP Prompts**  
+  - 📅 Target: Q2 2026 (May)  
+    - [x] Announce public preview 🎉  https://github.com/Azure-Samples/remote-mcp-functions-typescript
+    - [] Announce GA  
+
+- [ ] **MCP Input and Output Schema**  
+  - 📅 Target: Q3 2026 (July)  
+    - [] Announce public preview 🎉  https://github.com/Azure-Samples/remote-mcp-functions-typescript
+    - [] Announce GA  
+
 - [ ] **Blob SDK Binding**  
   - 📅 Target: Q1 2026 (February)  
     - [x] Announce GA 🎉  https://github.com/Azure-Samples/azure-functions-blob-sdk-bindings-nodejs/
@@ -26,19 +36,14 @@ Please share any feedback or let us know if any of the Node items need adjustmen
     - [x] Announce GA 🎉  https://github.com/Azure-Samples/azure-functions-servicebus-sdk-bindings-nodejs/
     - [Partial Failure Handling](https://techcommunity.microsoft.com/blog/appsonazureblog/take-control-of-every-message-partial-failure-handling-for-service-bus-triggers-/4504893)
 
-- [ ] **ServiceBus Binding with Partial Batch Failures** - ServiceBusTopic Trigger 
-  - 📅 Target: Q1 2026 (February)  
-    - [] Announce GA 🎉
-    - Sample
-
 - [ ] **Connectors Support for NodeJs**  Azure Functions Connectors let customers react to events from Microsoft 365/SaaS apps with secure, managed OAuth typed triggers/actions while keeping true serverless scale-to-zero.  
   - 📅 Preview Target: Q2 2026 (June)  
     - [ ] Preview Annoucement and Samples
   - 📅 GA Target: Q2 2026 (August)  
      - [ ] GA 
 
-- [ ] **Node 24 GA Language Support – Linux**     [**DELAYED**]
-  - 📅 Target: ~~Q1 2026 (January)~~ Q2 2026 (May) **DELAYED**
+- [ ] **Node 24 GA Language Support – Linux**     [**DELAYED**] [ETA May 25, 2026]
+  - 📅 Target: ~~Q1 2026 (January)~~ Q2 2026 (May) **DELAYED** [ETA May 25, 2026]
   - Subtasks:  
     - [x] Add support in the worker  
     - [x] Add support for Linux in Azure  
@@ -46,11 +51,11 @@ Please share any feedback or let us know if any of the Node items need adjustmen
     - [x] Announce public preview 🎉  
     - [x] Roll out LTS version of Node.js  
     - [x] Ensure existing performance optimizations and platform image caching available in all regions.  
-    - [ ] Remote Build with Node Functions Apps - Oryx
-    - [ ] Announce GA  
+    - [x] Remote Build with Node Functions Apps - Oryx
+    - [ ] Announce GA [ETA May 25, 2026]
 
-- [ ] **Node 24 Language Support – Windows**   [**DELAYED**]
-  - 📅 Target: ~~Q1 2026 (January)~~ Q2 2026 (May)
+- [ ] **Node 24 Language Support – Windows**   [**DELAYED**] [ETA May 25, 2026]
+  - 📅 Target: ~~Q1 2026 (January)~~ Q2 2026 (May) [ETA May 25, 2026]
   - Notes: Dependency on Infra which is slower with deployment than linux
   - Subtasks:  
     - [x] Add support in the worker  
@@ -59,13 +64,13 @@ Please share any feedback or let us know if any of the Node items need adjustmen
     - [x] Announce public preview 🎉  
     - [x] Roll out LTS version of Node.js  
     - [x] Ensure existing performance optimizations and platform image caching available in all regions.  
-    - [ ] Remote Build with Node Functions Apps - Oryx
-    - [ ] Announce GA  
+    - [x] Remote Build with Node Functions Apps - Oryx 
+    - [ ] Announce GA  [ETA May 25, 2026]
 
-- [ ] **Node 26 Preview Language Support – Linux**  
+- [ ] **Node 26 Preview Language Support – Linux**  [Started]
   - 📅 Target: Q4 2026 (October)  
   - Subtasks:  
-    - [ ] Add support in the worker  
+    - [x] Add support in the worker  
     - [ ] Add support for Linux in Azure  
     - [ ] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
     - [ ] Announce public preview 🎉  
@@ -74,11 +79,11 @@ Please share any feedback or let us know if any of the Node items need adjustmen
     - [ ] Remote Build with Node Functions Apps - Oryx
     - [ ] Announce GA  
 
-- [ ] **Node 26 Preview Language Support – Windows**  
+- [ ] **Node 26 Preview Language Support – Windows**  [Started]
   - 📅 Target: Q4 2026 (October)  
   - Notes: Dependency on Infra which is slower with deployment than linux
   - Subtasks:  
-    - [ ] Add support in the worker  
+    - [x] Add support in the worker  
     - [ ] Add support for Windows in Azure  
     - [ ] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
     - [ ] Announce public preview 🎉  
