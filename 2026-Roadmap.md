@@ -52,7 +52,7 @@ Please share any feedback or let us know if any of the Node items need adjustmen
     - [x] Roll out LTS version of Node.js  
     - [x] Ensure existing performance optimizations and platform image caching available in all regions.  
     - [x] Remote Build with Node Functions Apps - Oryx
-    - [ ] Announce GA [ETA May 25, 2026]
+    - [x] Announce GA [ETA May 25, 2026]
 
 - [ ] **Node 24 Language Support – Windows**   [**DELAYED**] [ETA May 25, 2026]
   - 📅 Target: ~~Q1 2026 (January)~~ Q2 2026 (May) [ETA May 25, 2026]
@@ -65,15 +65,15 @@ Please share any feedback or let us know if any of the Node items need adjustmen
     - [x] Roll out LTS version of Node.js  
     - [x] Ensure existing performance optimizations and platform image caching available in all regions.  
     - [x] Remote Build with Node Functions Apps - Oryx 
-    - [ ] Announce GA  [ETA May 25, 2026]
+    - [x] Announce GA  [ETA May 25, 2026]
 
 - [ ] **Node 26 Preview Language Support – Linux**  [Started]
   - 📅 Target: Q4 2026 (October)  
   - Subtasks:  
     - [x] Add support in the worker  
-    - [ ] Add support for Linux in Azure  
-    - [ ] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
-    - [ ] Announce public preview 🎉  
+    - [x] Add support for Linux in Azure  
+    - [x] Add Node 24 as an option in tooling (VS Code, portal, core tools, az cli)  
+    - [x] Announce public preview 🎉  
     - [ ] Roll out LTS version of Node.js  
     - [ ] Ensure existing performance optimizations and platform image caching available in all regions.  
     - [ ] Remote Build with Node Functions Apps - Oryx
