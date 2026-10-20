@@ -12,33 +12,33 @@ Please share any feedback or let us know if any of the Node items need adjustmen
 
 ### P0 – High Priority
 
-- [ ] **MCP Apps and MCP Resource Trigger**  
+- [x] **MCP Apps and MCP Resource Trigger**  
   - 📅 Target: Q1 2026 (March)  
     - [x] Announce public preview 🎉  https://github.com/Azure-Samples/remote-mcp-functions-typescript
     - [x] Announce GA  
 
-- [ ] **MCP Prompts**  
+- [x] **MCP Prompts**  
   - 📅 Target: Q2 2026 (May)  
     - [x] Announce public preview 🎉  https://github.com/Azure-Samples/remote-mcp-functions-typescript
-    - [] Announce GA  
+    - [x] Announce GA  
 
-- [ ] **MCP Input and Output Schema**  
+- [x] **MCP Input and Output Schema**  
   - 📅 Target: Q3 2026 (July)  
-    - [] Announce public preview 🎉  https://github.com/Azure-Samples/remote-mcp-functions-typescript
-    - [] Announce GA  
+    - [x] Announce public preview 🎉  https://github.com/Azure-Samples/remote-mcp-functions-typescript
+    - [x] Announce GA  
 
-- [ ] **Blob SDK Binding**  
+- [x] **Blob SDK Binding**  
   - 📅 Target: Q1 2026 (February)  
     - [x] Announce GA 🎉  https://github.com/Azure-Samples/azure-functions-blob-sdk-bindings-nodejs/
 
-- [ ] **ServiceBus Binding with Partial Batch Failures**   - ServiceBusQueue Trigger 
+- [x] **ServiceBus Binding with Partial Batch Failures**   - ServiceBusQueue Trigger 
   - 📅 Target: Q1 2026 (February)  
     - [x] Announce GA 🎉  https://github.com/Azure-Samples/azure-functions-servicebus-sdk-bindings-nodejs/
     - [Partial Failure Handling](https://techcommunity.microsoft.com/blog/appsonazureblog/take-control-of-every-message-partial-failure-handling-for-service-bus-triggers-/4504893)
 
 - [ ] **Connectors Support for NodeJs**  Azure Functions Connectors let customers react to events from Microsoft 365/SaaS apps with secure, managed OAuth typed triggers/actions while keeping true serverless scale-to-zero.  
   - 📅 Preview Target: Q2 2026 (June)  
-    - [ ] Preview Annoucement and Samples
+    - [x] Preview Annoucement and Samples
   - 📅 GA Target: Q2 2026 (August)  
      - [ ] GA 
 
